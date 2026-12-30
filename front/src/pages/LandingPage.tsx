@@ -1,3 +1,22 @@
+// import AppPreview from "../components/landing/AppPreview"
+import CtaBand from "../components/landing/CtaBand"
+import FeatureSection from "../components/landing/FeatureSection"
+import HeroSection from "../components/landing/HeroSection"
+import LandingHeader from "../components/landing/LandingHeader"
+import LandingFooter from "../components/landing/LandingFooter"
+import StepSection from "../components/landing/StepSection"
+
 export default function LandingPage(){
-    return <h1>랜딩</h1>
+    return (
+        <>
+        <LandingHeader/>
+        <main>
+            <HeroSection/>
+            <FeatureSection/>
+            <StepSection/>
+            <CtaBand/>
+        </main>
+        <LandingFooter/>
+        </>
+    )
 }
