@@ -1,0 +1,85 @@
+.hero {
+    overflow-x: clip; /* 걸친 스티커 때문에 가로 스크롤 생기지 않게 */
+    padding: 110px 0 140px;
+    background-color: #fbfcff;
+    background-image:
+        linear-gradient(var(--color-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--color-line) 1px, transparent 1px);
+    background-size: 44px 44px;
+}
+
+.hero__text {
+    position: relative;
+    text-align: center;
+}
+
+.hero__title {
+    font-size: 56px;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: -1px;
+}
+
+.hero__pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 28px 0 24px;
+    border-radius: 999px;
+    background: var(--color-primary-soft);
+    color: var(--color-primary-deep);
+    font-weight: 800;
+}
+.hero__pill::before {
+    content: '';
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--color-primary);
+}
+
+.hero__memo {
+    position: absolute;
+    top: 104px;
+    left: calc(50% + 250px);
+    display: flex;
+    align-items: flex-end;
+}
+.hero__memo .sticker {
+    margin-bottom: -28px;
+}
+
+/* 스티커 위치 (가운데 기준) */
+.hero__sun {
+    position: absolute;
+    top: 0;
+    left: calc(50% - 550px);
+}
+
+.hero__spark {
+    position: absolute;
+    top: -12px;
+    left: calc(50% + 330px);
+}
+
+.hero__desc {
+    margin-top: 28px;
+    font-size: 20px;
+    color: var(--color-text-sub);
+}
+
+.hero__buttons {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 36px;
+}
+
+.hero__caption {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 28px;
+    font-size: 13px;
+    color: var(--color-text-weak);
+}

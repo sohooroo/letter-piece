@@ -1,0 +1,22 @@
+.handwriting {
+    display: inline-block;
+    font-family: var(--font-hand);
+    line-height: 1.1;
+    white-space: nowrap;
+}
+
+.handwriting--coral {
+    color: var(--color-coral);
+}
+
+.handwriting--blue {
+    color: var(--color-primary);
+}
+
+.handwriting--yellow {
+    color: var(--color-highlight);
+}
+
+.handwriting--white {
+    color: #fff;
+}

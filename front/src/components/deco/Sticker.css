@@ -1,0 +1,35 @@
+/* 스티커 : 흰 테두리 + 살짝 그림자 (다이어리에 붙인 느낌) */
+.sticker {
+    display: inline-block;
+    flex-shrink: 0;
+    overflow: visible;
+    filter: var(--shadow-sticker);
+    pointer-events: none;
+}
+
+.sticker__border {
+    stroke: var(--sticker-border);
+    stroke-width: 4;
+    stroke-linejoin: round;
+}
+
+.sticker__ray {
+    fill: none;
+    stroke: var(--sticker-sun);
+    stroke-width: 3.5;
+    stroke-linecap: round;
+}
+
+.sticker__line {
+    fill: none;
+    stroke: var(--color-coral);
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* 반짝이·화살표는 그림자 없이 */
+.sticker--spark,
+.sticker--arrow {
+    filter: none;
+}

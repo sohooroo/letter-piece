@@ -63,3 +63,7 @@
     background: var(--color-primary-soft);
     color: var(--color-primary-deep);
 }
+
+.btn--lg:not(:has(.btn__knob)) {
+    padding: 0 28px;
+}
