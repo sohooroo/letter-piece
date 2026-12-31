@@ -12,9 +12,14 @@ export default function HeroSection() {
             <Sticker name="sun" size={64} className="hero__sun" />
             <Sticker name="spark" size={64} className="hero__spark" />
             <h1 className="hero__title">
+            <span>
             하루 한 장으로 쌓이는
-            <br />
-            나만의 <span className="hero__pill">다이어리</span>
+
+            </span>
+            <span>
+            나만의 <b className="hero__pill">다이어리</b>
+
+            </span>
             </h1>
             <div className="hero__memo">
             <Sticker name="arrow" size={56} />
